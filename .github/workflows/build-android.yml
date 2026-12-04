@@ -2,6 +2,9 @@ name: Build Android standalone APK
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - local/qm-extras
 
 jobs:
   android:

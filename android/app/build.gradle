@@ -187,8 +187,7 @@ android {
         standalone {
             // 可直接侧载的本地测试包：内置 JS bundle，但仍使用 debug keystore。
             initWith release
-            applicationIdSuffix ".preview"
-            versionNameSuffix "-adaptive-preview"
+            // 2026-12-05: local official build, no preview identifiers.
             debuggable false
             minifyEnabled true
             signingConfig signingConfigs.debug

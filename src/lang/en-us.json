@@ -1180,5 +1180,6 @@
   "download_file_name_1": "Title - Artist",
   "download_file_name_2": "Artist - Title",
   "download_file_name_3": "Title",
-  "download_settings_hint": "Applies only to downloads started afterwards. Active and completed files are unaffected."
+  "download_settings_hint": "Applies only to downloads started afterwards. Active and completed files are unaffected.",
+  "setting_version_auto_check_update": "Check for updates on startup"
 }

@@ -1180,5 +1180,6 @@
   "download_file_name_1": "歌名 - 歌手",
   "download_file_name_2": "歌手 - 歌名",
   "download_file_name_3": "歌名",
-  "download_settings_hint": "僅影響之後開始的下載，正在下載和已完成的檔案不受影響。"
+  "download_settings_hint": "僅影響之後開始的下載，正在下載和已完成的檔案不受影響。",
+  "setting_version_auto_check_update": "啟動時自動檢查更新"
 }
